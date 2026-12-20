@@ -860,6 +860,23 @@
 		"difficulty": "?",
 		"comment": "Violin + Piano version: https://www.youtube.com/watch?v=sVb8QtKuS-w (violin by TAM)"
 	},
+	"th06_07_4":{
+		"title": "即興曲",
+		"title_en": "Impromptu",
+		"original": "th06_07",
+		"circle": "Everfades",
+		"album": "Reverie",
+		"arranger": "まてやん",
+		"transcriber": ["Midori Yakumo", "Radiancal"],
+		"pdf": "default",
+		"performance": [
+			{"performer": null, "link": "https://www.youtube.com/watch?v=z41uIGZ8FJk"}
+		],
+		"type": "arrange",
+		"difficulty": "?",
+		"comment": "Midori Yakumo's score can be found here: https://www.youtube.com/watch?v=sGou9WD2aAg (in pinned comment). It was recently revised by Radiancal (video: https://www.youtube.com/watch?v=dzCavZv1U1s ).",
+		"date": "2026/12/20"
+	},
     "th06_07_5":{
 		"title": null,
 		"original": "th06_07",
@@ -1288,14 +1305,15 @@
 		"circle": "Everfades",
 		"album": "Reverie",
 		"arranger": "Akt",
-		"transcriber": "Frioniel",
+		"transcriber": "Radiancal",
 		"pdf": "default",
 		"performance": [
-			{"performer": null, "link": "https://www.youtube.com/watch?v=6T5KhFm-ohs"},
-			{"performer": "Frioniel", "link": "https://www.bilibili.com/video/BV1i4411P7he"}
+			{"performer": null, "link": "https://www.youtube.com/watch?v=6T5KhFm-ohs"}
 		],
 		"type": "arrange",
-		"difficulty": "?"
+		"difficulty": "?",
+		"comment": "Update 2026/12/20: Replaced Frioniel's transcription with a more accurate one. The old score is moved to th06_15_3_old, since the original video is deleted.",
+		"date": "2026/12/20"
 	},
 	"th06_15_5":{
 		"title": "Piano Serenade",
@@ -1648,7 +1666,7 @@
 		"circle": "Everfades",
 		"album": "Reverie",
 		"arranger": "A'",
-		"transcriber": "Wayfinder",
+		"transcriber": "Radiancal",
 		"pdf": "default",
 		"performance": [
 			{"performer": null, "link": "https://www.youtube.com/watch?v=GqvehXsEjN4"},
@@ -1657,7 +1675,8 @@
 		],
 		"type": "arrange",
 		"difficulty": "1",
-		"comment": "Violin + Piano version: https://www.youtube.com/watch?v=hzTUNHwm2Tk (violin by TAM)"
+		"comment": "Violin + Piano version: https://www.youtube.com/watch?v=hzTUNHwm2Tk (violin by TAM) \n\nUpdate 2026/12/20: Replaced Wayfinder's transcription with a more accurate one.",
+		"date": "2026/12/20"
 	},
 	"th07_08_3":{
 		"title": "春の訪れは御札とともに",
@@ -1779,7 +1798,7 @@
 		"circle": "Everfades",
 		"album": "Reverie",
 		"arranger": "風街詠史",
-		"transcriber": "cupcirno",
+		"transcriber": "Radiancal",
 		"pdf": "default",
 		"performance": [
 			{"performer": null, "link": "https://www.youtube.com/watch?v=RZ_CE9S5bWI"},
@@ -1787,7 +1806,8 @@
 		],
 		"type": "arrange",
 		"difficulty": "4",
-		"date": "2025/06/30"
+		"comment": "Update 2026/12/20: Replaced cupcirno's transcription with a more accurate one.",
+		"date": "2026/12/20"
 	},
 	"th07_11":{
 		"title": "東方妖々夢 ～ 広有射怪鳥事",
@@ -2481,13 +2501,15 @@
 		"circle": "Everfades",
 		"album": "Reverie",
 		"arranger": "夜皇禰実",
-		"transcriber": "takoyaki",
+		"transcriber": "Radiancal",
 		"pdf": "default",
 		"performance": [
 			{"performer": null, "link": "https://www.youtube.com/watch?v=D4EMdfZEA5I"}
 		],
 		"type": "arrange",
-		"difficulty": "3"
+		"difficulty": "3",
+		"comment": "Update 2026/12/20: Replaced takoyaki's transcription with a more accurate one.",
+		"date": "2026/12/20"
 	},
     "th08_08_4":{
 		"title": null,
@@ -2612,6 +2634,19 @@
 		"difficulty": "4",
 		"comment": "This piece is very long so I divided it into small sections. The recurring themes are marked A, B, and C. The other themes are labeled interlude 1, transition, and interlude 2. The introduction (measures 1-16) and ending (measures 209+) are not labeled. Measures 97-104 is another independent theme, but I marked it A' because measures 97, 99, and 101 sound like rhythmic variations of theme A. Interlude 1 has elements from both A (measures 51 vs 29) and B (measures 50 vs 109). Interlude 2 could be seen as an extension of A3 because of similar LH patterns. The two interludes have oddly similar beginnings, but 1 stays cheerful while 2 becomes dramatic. \nThe transition section has 16 measures of bitonality, where LH stays in d# minor but RH moves to e minor.This kind of dissonance can also be found in other tracks from the album, but not as long as this one. This section gives me a mysterious feeling, as if something huge is about to happen. \nThe \"free rhythm\" and \"capriccioso\" sections are meant to be really free, unbound to tempo or time signature. There are some bars that are not 4/4 time, but they really don't matter. The LH patterns can be anything you want, as long as they follow the harmonic progression. The RH notes should not be aligned to the LH, so that the melody sounds like floating over the bass. The written-out notation of measures 81-84 is just an example of how to achieve this effect (as done by the arranger).",
 		"date": "2024/06/09"
+	},
+	"th08_09_7":{
+		"title": "Prelude \"Hakurei\"",
+		"original": "th08_09",
+		"arranger": "Knix6593",
+		"pdf": "default",
+		"performance": [
+			{"performer": null, "link": "https://www.youtube.com/watch?v=_7M8gEC8sNc"}
+		],
+		"type": "arrange",
+		"difficulty": "?",
+		"comment": "Chopin Prelude Op.28 No.16: https://www.youtube.com/watch?v=3LmH18JCfnI ",
+		"date": "2026/12/20"
 	},
 	"th08_10_3":{
 		"title": null,
@@ -3026,7 +3061,7 @@
 		"transcriber": "Knix6593",
 		"pdf": "default",
 		"performance": [
-			{"performer": null, "link": "https://www.youtube.com/watch?v=UFlI3PhUKnM"}
+			{"performer": null, "link": "https://www.youtube.com/watch?v=M5AFuwQQWWs"}
 		],
 		"type": "arrange",
 		"difficulty": "3",
